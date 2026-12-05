@@ -4,16 +4,16 @@
 
 Free tool to translate comics into Arabic on your own Windows PC, keeping the artwork and placing the translation inside the speech bubbles. No accounts, no subscriptions, nothing uploaded — all processing is local.
 
-## الحالة الحالية: المرحلة ١ (v0.3-stage1)
+## الحالة الحالية: المرحلة ١ (v0.3.1)
 
 الأداة الكاملة للترجمة على جهازك: تقرأ البالونات، تترجمها بالعربي المصري (نموذج Aya Expanse 8B عبر Ollama)، وترسم الترجمة مكان الأصل في الصفحة.
 
 ### التشغيل (٤ خطوات)
 
-1. نزّل `comic_translator_stage1_setup.zip` من [صفحة الإصدارات](../../releases) وفك الضغط عنه في أي مكان.
-2. أول تشغيل يحمّل مكونات الأداة من الإنترنت (حوالي ٤٠٠ ميجا، مرة واحدة فقط) — بعدها تعمل بدون إنترنت.
+1. نزّل `comic_translator_v0.3.1.zip` من [صفحة الإصدارات](../../releases) وفك الضغط عنه في أي مكان.
+2. دبل-كليك على `translate.bat` واختار الصفحة من النافذة (أو اسحب الصفحة وأسقطها عليه). أول تشغيل يحمّل مكونات الأداة من الإنترنت (حوالي ٤٠٠ ميجا، مرة واحدة فقط) — بعدها تعمل بدون إنترنت.
 3. تأكد أن Ollama يعمل وأن نموذج `aya-expanse:8b` موجود.
-4. اسحب صفحة (صورة أو PDF) وأسقطها على ملف `ترجمة.bat` — التفاصيل في ملف `اقرأني_أول_تجربة.txt` داخل الحزمة.
+4. التفاصيل في ملف `اقرأني_أول_تجربة.txt` داخل الحزمة.
 
 ### المميزات
 
@@ -24,8 +24,8 @@ Free tool to translate comics into Arabic on your own Windows PC, keeping the ar
 
 ## English
 
-Current release (v0.3-stage1) is the full local tool: it reads speech bubbles, translates them into Egyptian Arabic (Aya Expanse 8B via Ollama), and draws the translation back into the page. First run downloads its components from the internet once (~400 MB); afterwards it works fully offline. Nothing about your pages is ever uploaded.
+Current release (v0.3.1) is the full local tool: it reads speech bubbles, translates them into Egyptian Arabic (Aya Expanse 8B via Ollama), and draws the translation back into the page. Double-click `translate.bat` and pick a page, or drag a page onto it. First run downloads its components from the internet once (~400 MB); afterwards it works fully offline. Nothing about your pages is ever uploaded.
 
 **Requirements:** Windows 10/11, Ollama with `aya-expanse:8b`, ~2 GB free disk space.
 
-Older releases (v0.1-trial, v0.2-trial) were translation-quality trials that measure model output against human reference translations.
+Older releases (v0.1-trial, v0.2-trial, v0.3-stage1) were translation-quality trials and the first launcher.
